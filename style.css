@@ -263,4 +263,7 @@ main .shake{animation:shake .5s linear 3}
   .bp-stub img{width:60px;height:60px}
   .lightbox{padding:20px 10px}.lb-p,.lb-n{top:auto;bottom:18px}.lb-p{left:30%}.lb-n{right:30%}
 }
+@media (max-width:380px){
+  .nav{gap:8px;padding:6px 8px 6px 8px}.brand{gap:6px}.brand img{width:32px;height:32px}.brand span{font-size:.78rem}.brand b{margin-left:4px}.nav .btn-buy{padding:9px 10px;font-size:.72rem}
+}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

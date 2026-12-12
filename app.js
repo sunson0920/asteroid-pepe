@@ -2,7 +2,7 @@
 const CONFIG = {
   chain: "eth",                 // "eth" | "bsc" | "base"
   ca: "0xcomingsoon",           // paste the real contract address here
-  ticker: "ASTEROID",
+  ticker: "ASTERPEPE",
   supply: "1B",
   tax: "0%",
   socials: {                    // leave "" to hide a button
