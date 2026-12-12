@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASTEROID PEPE ($ASTEROID) · The Frog Who Suited Up</title>
+<meta name="description" content="ASTEROID PEPE ($ASTEROID): the Asteroid plush crew got a new pilot. A Pepe in the ASTERO*D suit, sitting on Mars, ready to ride a rock to the moon.">
+<meta name="theme-color" content="#0b0614">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ASTEROID PEPE ($ASTEROID)">
+<meta property="og:description" content="A Pepe in the ASTERO*D suit. Strapped to a rock, heading for Mars.">
+<meta property="og:image" content="og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ASTEROID PEPE ($ASTEROID)">
+<meta name="twitter:description" content="A Pepe in the ASTERO*D suit. Strapped to a rock, heading for Mars.">
+<meta name="twitter:image" content="og.jpg">
+<link rel="preload" href="bungee-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <radialGradient id="gRock" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#b9876a"/><stop offset=".55" stop-color="#7a4b38"/><stop offset="1" stop-color="#3a2219"/></radialGradient>
+    <radialGradient id="gPlanet" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#ffb37a"/><stop offset=".6" stop-color="#e2552b"/><stop offset="1" stop-color="#7d1f10"/></radialGradient>
+    <linearGradient id="gFlame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3a0"/><stop offset=".5" stop-color="#ff9a1f"/><stop offset="1" stop-color="#ff3d00" stop-opacity="0"/></linearGradient>
+  </defs>
+  <symbol id="i-rock" viewBox="0 0 100 100"><path d="M22 18 L58 8 L86 26 L94 58 L74 88 L36 92 L10 70 L6 38 Z" fill="url(#gRock)" stroke="#2a1710" stroke-width="3"/><circle cx="38" cy="38" r="9" fill="#5a3426"/><circle cx="66" cy="60" r="12" fill="#5a3426"/><circle cx="34" cy="70" r="6" fill="#5a3426"/><circle cx="70" cy="30" r="5" fill="#5a3426"/></symbol>
+  <symbol id="i-planet" viewBox="0 0 120 100"><ellipse cx="60" cy="52" rx="56" ry="14" fill="none" stroke="#c9b6ff" stroke-width="5" opacity=".9"/><circle cx="60" cy="50" r="32" fill="url(#gPlanet)"/><path d="M6 54 Q60 78 114 50" fill="none" stroke="#c9b6ff" stroke-width="5"/></symbol>
+  <symbol id="i-star" viewBox="0 0 100 100"><path d="M50 0 C55 38 62 45 100 50 C62 55 55 62 50 100 C45 62 38 55 0 50 C38 45 45 38 50 0Z" fill="#fff6c8"/></symbol>
+  <symbol id="i-rocket" viewBox="0 0 60 140"><path d="M30 2 C48 22 52 50 50 96 L10 96 C8 50 12 22 30 2Z" fill="#f4f4fb" stroke="#1c2a5c" stroke-width="3"/><circle cx="30" cy="44" r="9" fill="#58b947" stroke="#1c2a5c" stroke-width="3"/><path d="M10 74 L0 104 L12 98Z M50 74 L60 104 L48 98Z" fill="#1c2a5c"/><path d="M14 96 L46 96 L30 138Z" fill="url(#gFlame)"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 100 90"><path d="M50 88 C20 64 0 46 0 26 C0 10 12 0 26 0 C38 0 46 8 50 16 C54 8 62 0 74 0 C88 0 100 10 100 26 C100 46 80 64 50 88Z" fill="#3c6fc4" stroke="#1c2a5c" stroke-width="5"/></symbol>
+</svg>
+
+<header class="nav">
+  <a class="brand" href="#top"><img src="logo.webp" alt="" width="40" height="40"><span>ASTEROID<b>PEPE</b></span></a>
+  <nav class="links"><a href="#log">Mission Log</a><a href="#comms">Comms</a><a href="#photos">Photos</a><a href="#fuel">Fuel</a><a href="#board">Board</a></nav>
+  <a class="btn btn-buy" data-link="buy" target="_blank" rel="noopener">BUY $<span data-text="ticker">ASTEROID</span></a>
+</header>
+
+<main id="top">
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="stars" aria-hidden="true"></div>
+  <div class="horizon" aria-hidden="true"></div>
+  <div class="floaters" id="floaters" aria-hidden="true">
+    <svg class="fl f1"><use href="#i-planet"/></svg>
+    <svg class="fl f2"><use href="#i-star"/></svg>
+    <svg class="fl f3"><use href="#i-rocket"/></svg>
+    <svg class="fl f4"><use href="#i-star"/></svg>
+    <svg class="fl f5"><use href="#i-heart"/></svg>
+    <svg class="fl f6"><use href="#i-star"/></svg>
+  </div>
+  <div class="rocks" id="rocks"></div>
+
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="kicker"><span class="dot"></span> MISSION <span data-text="ticker">ASTEROID</span><span class="kick2"> · CREW OF ONE FROG</span></p>
+      <h1 class="title"><span class="t1">ASTEROID</span><span class="t2">PEPE</span></h1>
+      <p class="sub">The plush that flew with the Polaris Dawn crew became the SpaceX mascot. Then a frog borrowed the suit. Same <b>ASTERO*D</b> collar, same blue heart, new pilot. Feels good, man. Feels <em>weightless</em>.</p>
+      <div class="ca-pill">
+        <span class="ca-label">CA</span>
+        <code class="ca" data-text="ca">0xcomingsoon</code>
+        <button class="copy" type="button" aria-label="Copy contract address">COPY</button>
+      </div>
+      <div class="cta">
+        <a class="btn btn-buy big" data-link="buy" target="_blank" rel="noopener">BUY ON <span data-text="dexName">JUPITER</span></a>
+        <button class="btn btn-launch big" id="launchBtn" type="button"><span class="lbl">🚀 LAUNCH PEPE</span></button>
+      </div>
+      <p class="hint">psst · tap the asteroids to clear the flight path <span class="score">cleared: <b id="score">0</b></span></p>
+    </div>
+    <div class="hero-art">
+      <div class="orbit o1"></div><div class="orbit o2"></div>
+      <div class="sat"><img src="logo.webp" alt="" width="64" height="64"></div>
+      <img class="pepe" id="heroPepe" src="hero-pepe.webp" alt="ASTEROID PEPE plush astronaut waving" width="605" height="820">
+      <div class="badge-burst"><span>FIRST<br>FROG<br>IN SPACE</span></div>
+    </div>
+  </div>
+
+  <div class="hud">
+    <div><small>CHAIN</small><b data-text="chainName">Solana</b></div>
+    <div><small>TICKER</small><b>$<span data-text="ticker">ASTEROID</span></b></div>
+    <div><small>SUPPLY</small><b data-text="supply">1B</b></div>
+    <div><small>TAX</small><b data-text="tax">0%</b></div>
+    <div><small>STATUS</small><b class="blink">GO FOR LAUNCH</b></div>
+  </div>
+</section>
+
+<div class="mq-wrap" aria-hidden="true"><div class="marquee"><div class="track" id="marquee"></div></div></div>
+
+<!-- ============ DOCKING / TILE ASSEMBLY ============ -->
+<section class="dock" id="dock">
+  <div class="dock-sticky">
+    <div class="dock-text">
+      <p class="kicker">DOCKING SEQUENCE</p>
+      <h2 class="h2">Assembling<br>the crew<span class="pct" id="dockPct">0%</span></h2>
+      <p class="muted">Every piece of this frog drifted in from a different corner of the timeline. Keep scrolling and watch him dock.</p>
+      <div class="dock-bar"><i id="dockBar"></i></div>
+    </div>
+    <div class="tiles-wrap"><div class="tiles" id="tiles"></div><div class="dock-flash" id="dockFlash">DOCKED ✓</div></div>
+  </div>
+</section>
+
+<!-- ============ STORY / MISSION LOG ============ -->
+<section class="log" id="log">
+  <div class="wrap">
+    <p class="kicker center">MISSION LOG</p>
+    <h2 class="h2 center">How a plush became a mascot<br><span class="green">and a frog took the seat</span></h2>
+    <ol class="timeline">
+      <li class="entry">
+        <div class="stamp">SEP 2024</div>
+        <div class="card"><h3>Zero-g indicator, designed by Liv</h3><p>For the Polaris Dawn mission, 13-year-old space fan Liv Perrotto sketched a little Shiba inspired by Elon's dog Floki. It flew to orbit as the crew's zero-gravity indicator. Its name: <b>Asteroid</b>.</p></div>
+      </li>
+      <li class="entry">
+        <div class="stamp">APR 16 2026</div>
+        <div class="card"><h3>Eight questions on a nightstand</h3><p>Liv passed away in January after five years fighting cancer, with a list of questions for Elon still unanswered. Her mother shared them through Glenn Beck. The last one: could Asteroid be SpaceX's official mascot?</p></div>
+      </li>
+      <li class="entry hot">
+        <div class="stamp">APR 18 2026</div>
+        <div class="card"><h3>"Ok 😀"</h3><p>Elon answered all eight. Question eight got the best answer on the internet. Asteroid became the SpaceX mascot, and crypto timelines lost their minds.</p></div>
+      </li>
+      <li class="entry">
+        <div class="stamp">AUG 2026</div>
+        <div class="card"><h3>Official plush, SpaceX store</h3><p>SpaceX listed the official Asteroid plush, designed by "Liv P", honorary member of the Polaris Dawn team. Fluffiest ears in the solar system.</p></div>
+      </li>
+      <li class="entry pepe">
+        <div class="stamp">T-MINUS NOW</div>
+        <div class="card"><img src="logo.webp" alt="" width="84" height="84"><div><h3>Pepe suits up</h3><p>The internet's oldest frog zipped into the ASTERO*D suit, hung the badge on his chest and sat down on Mars. No roadmap, no promises. Just a smug little astronaut and a rock to ride.</p></div></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ COMMS (X posts) ============ -->
+<section class="comms" id="comms">
+  <div class="wrap">
+    <p class="kicker center">INCOMING TRANSMISSIONS</p>
+    <h2 class="h2 center">Ground control said <span class="green">"Ok 😀"</span></h2>
+    <div class="tx-grid">
+      <article class="tx">
+        <header><span class="led"></span>CH-01 · GLENN BECK · APR 16</header>
+        <blockquote class="twitter-tweet" data-theme="dark" data-dnt="true"><p lang="en" dir="ltr">At 15 years old, Liv Perrotto’s biggest dream was to meet @elonmusk. She had even written out a list of questions to ask him...</p>&mdash; Glenn Beck (@glennbeck) <a href="https://twitter.com/glennbeck/status/2044889292225311088">April 16, 2026</a></blockquote>
+      </article>
+      <article class="tx main">
+        <header><span class="led on"></span>CH-00 · ELON MUSK · APR 18 · PRIORITY</header>
+        <blockquote class="twitter-tweet" data-theme="dark" data-dnt="true"><p lang="en" dir="ltr">No Yes Yes Your Name Yes, a several times. Kyoto. teamLab. Yes Yes Ok 😀</p>&mdash; Elon Musk (@elonmusk) <a href="https://twitter.com/elonmusk/status/2045577165534875928">April 18, 2026</a></blockquote>
+      </article>
+      <article class="tx">
+        <header><span class="led"></span>CH-02 · GLENN BECK · AUG 27</header>
+        <blockquote class="twitter-tweet" data-theme="dark" data-dnt="true"><p lang="en" dir="ltr">Amazing update! Thanks to this incredible audience, @SpaceX has just fulfilled another one of Liv Perrotto's final wishes...</p>&mdash; Glenn Beck (@glennbeck) <a href="https://twitter.com/glennbeck/status/2093047515029667978">August 27, 2026</a></blockquote>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="photos" id="photos">
+  <div class="wrap">
+    <p class="kicker center">FLIGHT PHOTOS</p>
+    <h2 class="h2 center">Pepe's camera roll</h2>
+    <div class="bento" id="bento">
+      <figure class="b-a"><img src="asteroid-ride.webp" alt="Pepe riding a flaming asteroid" loading="lazy"><figcaption>Yeehaw, rock rider</figcaption></figure>
+      <figure class="b-b"><img src="mars-flag.webp" alt="Pepe planting a heart flag on Mars" loading="lazy"><figcaption>Planted the heart</figcaption></figure>
+      <figure class="b-c"><img src="rocket-launch.webp" alt="Pepe hugging a rocket at liftoff" loading="lazy"><figcaption>Hold on tight</figcaption></figure>
+      <figure class="b-d"><img src="zero-g.webp" alt="Pepe floating in zero gravity with Earth in the window" loading="lazy"><figcaption>Zero-g indicator: active</figcaption></figure>
+      <figure class="b-e"><img src="moon-hodl.webp" alt="Pepe on the moon holding a green chart" loading="lazy"><figcaption>Only up from here</figcaption></figure>
+      <figure class="b-f"><img src="mission-patch.webp" alt="ASTEROID PEPE mission patch" loading="lazy"><figcaption>Official-ish patch</figcaption></figure>
+      <figure class="b-g"><img src="launch-tower.webp" alt="Pepe giving a thumbs up at the launch tower" loading="lazy"><figcaption>Crew walkout</figcaption></figure>
+      <figure class="b-h"><img src="mars-wide.webp" alt="Pepe sitting on Mars with a rocket and rover" loading="lazy"><figcaption>Base camp, Mars</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FUEL / TOKENOMICS ============ -->
+<section class="fuel" id="fuel">
+  <div class="wrap">
+    <p class="kicker center">FUEL CHECK</p>
+    <h2 class="h2 center">Tokenomics, <span class="orange">fully fueled</span></h2>
+    <div class="gauges">
+      <div class="gauge"><svg viewBox="0 0 120 120"><circle class="g-bg" cx="60" cy="60" r="50"/><circle class="g-fg green" cx="60" cy="60" r="50" data-fill="1"/></svg><div class="g-val"><b data-text="supply">1B</b><small>TOTAL SUPPLY</small></div></div>
+      <div class="gauge"><svg viewBox="0 0 120 120"><circle class="g-bg" cx="60" cy="60" r="50"/><circle class="g-fg orange" cx="60" cy="60" r="50" data-fill="0.02"/></svg><div class="g-val"><b data-text="tax">0%</b><small>BUY / SELL TAX</small></div></div>
+      <div class="gauge"><svg viewBox="0 0 120 120"><circle class="g-bg" cx="60" cy="60" r="50"/><circle class="g-fg purple" cx="60" cy="60" r="50" data-fill="1"/></svg><div class="g-val"><b data-text="chainName">Solana</b><small>LAUNCH PAD</small></div></div>
+    </div>
+    <p class="muted center small">No team rocket boosters, no hidden payloads. One frog, one rock, one supply.</p>
+  </div>
+</section>
+
+<!-- ============ HOW TO BUY / BOARDING ============ -->
+<section class="board" id="board">
+  <div class="wrap board-grid">
+    <div class="boarding-pass">
+      <div class="bp-head"><span>BOARDING PASS</span><span>$<span data-text="ticker">ASTEROID</span></span></div>
+      <div class="bp-body">
+        <div class="bp-route"><div><small>FROM</small><b>EARTH</b></div><svg viewBox="0 0 60 140" class="bp-rocket"><use href="#i-rocket"/></svg><div><small>TO</small><b>MARS</b></div></div>
+        <div class="bp-meta"><div><small>PASSENGER</small><b>YOU</b></div><div><small>GATE</small><b data-text="dexName">Jupiter</b></div><div><small>SEAT</small><b>1B</b></div></div>
+        <div class="ca-pill alt"><span class="ca-label">CA</span><code class="ca" data-text="ca">0xcomingsoon</code><button class="copy" type="button" aria-label="Copy contract address">COPY</button></div>
+      </div>
+      <div class="bp-stub"><img src="logo.webp" alt="" width="90" height="90"><span>ASTEROID PEPE</span></div>
+    </div>
+    <div class="steps">
+      <p class="kicker">PRE-FLIGHT CHECKLIST</p>
+      <h2 class="h2">How to board</h2>
+      <ol>
+        <li><i>01</i><div><b>Get a wallet</b><span>Download <span data-text="wallet">Phantom or Solflare</span>.</span></div></li>
+        <li><i>02</i><div><b>Load fuel</b><span>Fund it with <span data-text="native">SOL</span>.</span></div></li>
+        <li><i>03</i><div><b>Go to <span data-text="dexName">Jupiter</span></b><span>Paste the CA above and swap for $<span data-text="ticker">ASTEROID</span>.</span></div></li>
+        <li><i>04</i><div><b>Strap in</b><span>Hold on like Pepe on a flaming rock.</span></div></li>
+      </ol>
+      <div class="cta">
+        <a class="btn btn-buy" data-link="buy" target="_blank" rel="noopener">BUY</a>
+        <a class="btn btn-ghost" data-link="chart" target="_blank" rel="noopener">CHART</a>
+        <a class="btn btn-ghost" data-link="explorer" target="_blank" rel="noopener"><span data-text="explorerName">Solscan</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-big">ASTEROID<span>PEPE</span></div>
+  <div class="socials" id="socials"></div>
+  <p class="disc">$<span data-text="ticker">ASTEROID</span> is a meme coin with no intrinsic value or expectation of financial return. It is a fan parody and is not affiliated with SpaceX, Elon Musk, the Polaris program, St. Jude or the Perrotto family. Pepe the Frog belongs to the internet. Fly responsibly.</p>
+</footer>
+
+<div class="rocket-fly" id="rocketFly" aria-hidden="true"><img src="hero-pepe.webp" alt=""><svg viewBox="0 0 60 140"><use href="#i-rocket"/></svg></div>
+<div class="countdown" id="countdown" aria-hidden="true"></div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer"><button class="lb-x" type="button" aria-label="Close">✕</button><button class="lb-p" type="button" aria-label="Previous">‹</button><figure><img alt=""><figcaption></figcaption></figure><button class="lb-n" type="button" aria-label="Next">›</button></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
