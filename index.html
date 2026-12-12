@@ -35,7 +35,7 @@
 
 <header class="nav">
   <a class="brand" href="#top"><img src="logo.webp" alt="" width="40" height="40"><span>ASTEROID<b>PEPE</b></span></a>
-  <nav class="links"><a href="#log">Mission Log</a><a href="#comms">Comms</a><a href="#photos">Photos</a><a href="#fuel">Fuel</a><a href="#board">Board</a></nav>
+  <nav class="links"><a href="#log">Mission Log</a><a href="#photos">Photos</a><a href="#fuel">Fuel</a><a href="#board">Board</a></nav>
   <a class="btn btn-buy" data-link="buy" target="_blank" rel="noopener">BUY $<span data-text="ticker">ASTEROID</span></a>
 </header>
 
@@ -65,7 +65,7 @@
         <button class="copy" type="button" aria-label="Copy contract address">COPY</button>
       </div>
       <div class="cta">
-        <a class="btn btn-buy big" data-link="buy" target="_blank" rel="noopener">BUY ON <span data-text="dexName">JUPITER</span></a>
+        <a class="btn btn-buy big" data-link="buy" target="_blank" rel="noopener">BUY ON <span data-text="dexName">UNISWAP</span></a>
         <button class="btn btn-launch big" id="launchBtn" type="button"><span class="lbl">🚀 LAUNCH PEPE</span></button>
       </div>
       <p class="hint">psst · tap the asteroids to clear the flight path <span class="score">cleared: <b id="score">0</b></span></p>
@@ -79,7 +79,7 @@
   </div>
 
   <div class="hud">
-    <div><small>CHAIN</small><b data-text="chainName">Solana</b></div>
+    <div><small>CHAIN</small><b data-text="chainName">Ethereum</b></div>
     <div><small>TICKER</small><b>$<span data-text="ticker">ASTEROID</span></b></div>
     <div><small>SUPPLY</small><b data-text="supply">1B</b></div>
     <div><small>TAX</small><b data-text="tax">0%</b></div>
@@ -132,28 +132,6 @@
   </div>
 </section>
 
-<!-- ============ COMMS (X posts) ============ -->
-<section class="comms" id="comms">
-  <div class="wrap">
-    <p class="kicker center">INCOMING TRANSMISSIONS</p>
-    <h2 class="h2 center">Ground control said <span class="green">"Ok 😀"</span></h2>
-    <div class="tx-grid">
-      <article class="tx">
-        <header><span class="led"></span>CH-01 · GLENN BECK · APR 16</header>
-        <blockquote class="twitter-tweet" data-theme="dark" data-dnt="true"><p lang="en" dir="ltr">At 15 years old, Liv Perrotto’s biggest dream was to meet @elonmusk. She had even written out a list of questions to ask him...</p>&mdash; Glenn Beck (@glennbeck) <a href="https://twitter.com/glennbeck/status/2044889292225311088">April 16, 2026</a></blockquote>
-      </article>
-      <article class="tx main">
-        <header><span class="led on"></span>CH-00 · ELON MUSK · APR 18 · PRIORITY</header>
-        <blockquote class="twitter-tweet" data-theme="dark" data-dnt="true"><p lang="en" dir="ltr">No Yes Yes Your Name Yes, a several times. Kyoto. teamLab. Yes Yes Ok 😀</p>&mdash; Elon Musk (@elonmusk) <a href="https://twitter.com/elonmusk/status/2045577165534875928">April 18, 2026</a></blockquote>
-      </article>
-      <article class="tx">
-        <header><span class="led"></span>CH-02 · GLENN BECK · AUG 27</header>
-        <blockquote class="twitter-tweet" data-theme="dark" data-dnt="true"><p lang="en" dir="ltr">Amazing update! Thanks to this incredible audience, @SpaceX has just fulfilled another one of Liv Perrotto's final wishes...</p>&mdash; Glenn Beck (@glennbeck) <a href="https://twitter.com/glennbeck/status/2093047515029667978">August 27, 2026</a></blockquote>
-      </article>
-    </div>
-  </div>
-</section>
-
 <!-- ============ GALLERY ============ -->
 <section class="photos" id="photos">
   <div class="wrap">
@@ -180,7 +158,7 @@
     <div class="gauges">
       <div class="gauge"><svg viewBox="0 0 120 120"><circle class="g-bg" cx="60" cy="60" r="50"/><circle class="g-fg green" cx="60" cy="60" r="50" data-fill="1"/></svg><div class="g-val"><b data-text="supply">1B</b><small>TOTAL SUPPLY</small></div></div>
       <div class="gauge"><svg viewBox="0 0 120 120"><circle class="g-bg" cx="60" cy="60" r="50"/><circle class="g-fg orange" cx="60" cy="60" r="50" data-fill="0.02"/></svg><div class="g-val"><b data-text="tax">0%</b><small>BUY / SELL TAX</small></div></div>
-      <div class="gauge"><svg viewBox="0 0 120 120"><circle class="g-bg" cx="60" cy="60" r="50"/><circle class="g-fg purple" cx="60" cy="60" r="50" data-fill="1"/></svg><div class="g-val"><b data-text="chainName">Solana</b><small>LAUNCH PAD</small></div></div>
+      <div class="gauge"><svg viewBox="0 0 120 120"><circle class="g-bg" cx="60" cy="60" r="50"/><circle class="g-fg purple" cx="60" cy="60" r="50" data-fill="1"/></svg><div class="g-val"><b data-text="chainName">Ethereum</b><small>LAUNCH PAD</small></div></div>
     </div>
     <p class="muted center small">No team rocket boosters, no hidden payloads. One frog, one rock, one supply.</p>
   </div>
@@ -193,7 +171,7 @@
       <div class="bp-head"><span>BOARDING PASS</span><span>$<span data-text="ticker">ASTEROID</span></span></div>
       <div class="bp-body">
         <div class="bp-route"><div><small>FROM</small><b>EARTH</b></div><svg viewBox="0 0 60 140" class="bp-rocket"><use href="#i-rocket"/></svg><div><small>TO</small><b>MARS</b></div></div>
-        <div class="bp-meta"><div><small>PASSENGER</small><b>YOU</b></div><div><small>GATE</small><b data-text="dexName">Jupiter</b></div><div><small>SEAT</small><b>1B</b></div></div>
+        <div class="bp-meta"><div><small>PASSENGER</small><b>YOU</b></div><div><small>GATE</small><b data-text="dexName">Uniswap</b></div><div><small>SEAT</small><b>1B</b></div></div>
         <div class="ca-pill alt"><span class="ca-label">CA</span><code class="ca" data-text="ca">0xcomingsoon</code><button class="copy" type="button" aria-label="Copy contract address">COPY</button></div>
       </div>
       <div class="bp-stub"><img src="logo.webp" alt="" width="90" height="90"><span>ASTEROID PEPE</span></div>
@@ -202,15 +180,15 @@
       <p class="kicker">PRE-FLIGHT CHECKLIST</p>
       <h2 class="h2">How to board</h2>
       <ol>
-        <li><i>01</i><div><b>Get a wallet</b><span>Download <span data-text="wallet">Phantom or Solflare</span>.</span></div></li>
-        <li><i>02</i><div><b>Load fuel</b><span>Fund it with <span data-text="native">SOL</span>.</span></div></li>
-        <li><i>03</i><div><b>Go to <span data-text="dexName">Jupiter</span></b><span>Paste the CA above and swap for $<span data-text="ticker">ASTEROID</span>.</span></div></li>
+        <li><i>01</i><div><b>Get a wallet</b><span>Download <span data-text="wallet">MetaMask or Rabby</span>.</span></div></li>
+        <li><i>02</i><div><b>Load fuel</b><span>Fund it with <span data-text="native">ETH</span>.</span></div></li>
+        <li><i>03</i><div><b>Go to <span data-text="dexName">Uniswap</span></b><span>Paste the CA above and swap for $<span data-text="ticker">ASTEROID</span>.</span></div></li>
         <li><i>04</i><div><b>Strap in</b><span>Hold on like Pepe on a flaming rock.</span></div></li>
       </ol>
       <div class="cta">
         <a class="btn btn-buy" data-link="buy" target="_blank" rel="noopener">BUY</a>
         <a class="btn btn-ghost" data-link="chart" target="_blank" rel="noopener">CHART</a>
-        <a class="btn btn-ghost" data-link="explorer" target="_blank" rel="noopener"><span data-text="explorerName">Solscan</span></a>
+        <a class="btn btn-ghost" data-link="explorer" target="_blank" rel="noopener"><span data-text="explorerName">Etherscan</span></a>
       </div>
     </div>
   </div>
@@ -228,6 +206,5 @@
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer"><button class="lb-x" type="button" aria-label="Close">✕</button><button class="lb-p" type="button" aria-label="Previous">‹</button><figure><img alt=""><figcaption></figcaption></figure><button class="lb-n" type="button" aria-label="Next">›</button></div>
 <div class="toast" id="toast" role="status"></div>
 <script src="app.js"></script>
-<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 </body>
 </html>

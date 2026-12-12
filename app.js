@@ -1,6 +1,6 @@
 /* ===== CONFIG: edit only this block to switch chain / set the CA ===== */
 const CONFIG = {
-  chain: "sol",                 // "sol" | "eth" | "bsc" | "base"
+  chain: "eth",                 // "eth" | "bsc" | "base"
   ca: "0xcomingsoon",           // paste the real contract address here
   ticker: "ASTEROID",
   supply: "1B",
@@ -14,9 +14,6 @@ const CONFIG = {
   buyLink: "", chartLink: "", explorerLink: ""
 };
 const CHAINS = {
-  sol:  { name:"Solana", native:"SOL", dex:"Jupiter", explorerName:"Solscan", wallet:"Phantom or Solflare",
-          buy:ca=>"https://jup.ag/swap/SOL-"+ca, chart:ca=>"https://dexscreener.com/solana/"+ca, explorer:ca=>"https://solscan.io/token/"+ca,
-          home:{buy:"https://jup.ag",chart:"https://dexscreener.com/solana",explorer:"https://solscan.io"} },
   eth:  { name:"Ethereum", native:"ETH", dex:"Uniswap", explorerName:"Etherscan", wallet:"MetaMask or Rabby",
           buy:ca=>"https://app.uniswap.org/swap?outputCurrency="+ca+"&chain=mainnet", chart:ca=>"https://dexscreener.com/ethereum/"+ca, explorer:ca=>"https://etherscan.io/token/"+ca,
           home:{buy:"https://app.uniswap.org/swap",chart:"https://dexscreener.com/ethereum",explorer:"https://etherscan.io"} },
@@ -29,7 +26,7 @@ const CHAINS = {
 };
 /* ===================================================================== */
 (function(){
-  const C = CHAINS[CONFIG.chain] || CHAINS.sol;
+  const C = CHAINS[CONFIG.chain] || CHAINS.eth;
   const live = CONFIG.ca && !/comingsoon/i.test(CONFIG.ca);
   const links = {
     buy: CONFIG.buyLink || (live ? C.buy(CONFIG.ca) : C.home.buy),
@@ -138,7 +135,7 @@ const CHAINS = {
 
   // reveal + gauges
   const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target);} }),{threshold:.15});
-  document.querySelectorAll(".entry,.tx,.bento figure,.gauge,.steps li,.boarding-pass").forEach(el=>{ el.classList.add("reveal"); io.observe(el); });
+  document.querySelectorAll(".entry,.bento figure,.gauge,.steps li,.boarding-pass").forEach(el=>{ el.classList.add("reveal"); io.observe(el); });
   const gio=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.querySelectorAll(".g-fg").forEach(c=>{ c.style.strokeDashoffset=314.16*(1-parseFloat(c.dataset.fill)); }); gio.unobserve(e.target);} }),{threshold:.3});
   document.querySelectorAll(".gauge").forEach(g=>gio.observe(g));
 
